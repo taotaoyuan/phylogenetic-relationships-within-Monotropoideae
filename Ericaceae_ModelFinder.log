@@ -1,0 +1,555 @@
+=============================================Commands=============================================
+cd D:\software\PhyloSuite_v1.2.3_Win64_with_plugins\PhyloSuite\myWorkPlace\GenBank_File\files\ModelFinder_results\2026_08_05-01_54_28
+"D:\software\PhyloSuite_v1.2.3_Win64_with_plugins\PhyloSuite\plugins\iqtree-2.2.0-Windows\bin\iqtree2.exe" -s "concatenation.fas" -m TESTNEWONLY -st DNA -nt AUTO -pre "concatenation_fas_iq_tree"
+==================================================================================================
+IQ-TREE multicore version 2.2.0 COVID-edition for Windows 64-bit built Jun  1 2022
+Developed by Bui Quang Minh, James Barbetti, Nguyen Lam Tung,
+Olga Chernomor, Heiko Schmidt, Dominik Schrempf, Michael Woodhams, Ly Trong Nhan.
+Host:    SC-202606081529 (AVX2, FMA3, 15 GB RAM)
+Command: D:\software\PhyloSuite_v1.2.3_Win64_with_plugins\PhyloSuite\plugins\iqtree-2.2.0-Windows\bin\iqtree2.exe -s concatenation.fas -m TESTNEWONLY -st DNA -nt AUTO -pre concatenation_fas_iq_tree
+Seed:    276563 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Aug 05 01:54:28 2026
+Kernel:  AVX+FMA - auto-detect threads (12 CPU cores detected)
+Reading alignment file concatenation.fas ... Fasta format detected
+Reading fasta file: done in 0.0106976 secs
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.020128 secs using 1630% CPU
+Alignment has 31 sequences with 47732 columns, 7925 distinct patterns
+7102 parsimony-informative, 4156 singleton sites, 36474 constant sites
+Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0001364 secs
+1  JQ067650_2                   6.61%    failed      0.07%
+2  MF120261_1                  77.12%    failed      0.00%
+3  MF120263_1                  78.61%    failed      0.00%
+4  MF120267_1                  82.80%    failed      0.00%
+5  MF120268_1                  78.69%    failed      0.00%
+6  MF120270_1                  78.63%    failed      0.00%
+7  MT491729_1                  85.88%    failed      0.00%
+8  MZ073672_1                   3.90%    failed      0.74%
+9  Monotropa_callistoma        80.94%    failed      0.00%
+10  NC_026690_1                  3.35%    failed      0.25%
+11  NC_029704_1                 81.86%    failed      0.00%
+12  NC_047438_1                 13.65%    failed      0.34%
+13  NC_053764_1                  8.16%    passed      8.60%
+14  NC_057623_1                  8.67%    failed      0.18%
+15  NC_058759_1                  7.92%    failed      0.16%
+16  NC_059849_1                  6.36%    failed      0.57%
+17  NC_062667_1                  6.41%    failed      0.80%
+18  NC_063094_1                  6.75%    passed      6.34%
+19  NC_063113_1                  3.25%    failed      1.12%
+20  NC_065477_1                  2.60%    failed      2.74%
+21  NC_067870_1                  7.14%    failed      2.14%
+22  NC_069023_1                  6.90%    failed      2.89%
+23  NC_071868_1                  6.61%    failed      0.83%
+24  NC_073583_1                 33.90%    failed      0.00%
+25  NC_082049_1                  5.03%    failed      1.15%
+26  NC_088559_1                 20.50%    passed     67.45%
+27  PQ284534_1                   6.39%    failed      0.48%
+28  PQ304570_1                  82.06%    failed      0.00%
+29  PV200167_1                  20.49%    passed     69.87%
+30  Pleuricospora_fimbriolata   85.51%    failed      0.00%
+31  Sarcodes_sanguinea          85.66%    failed      0.00%
+WARNING: 11 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                       34.91%  27 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.0005401 secs
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.017 seconds
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+58 trees examined
+Threads: 1 / Time: 12.204 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -224128
+Threads: 2 / Time: 7.784 sec / Speedup: 1.568 / Efficiency: 78% / LogL: -224128
+Threads: 3 / Time: 6.266 sec / Speedup: 1.948 / Efficiency: 65% / LogL: -224128
+Threads: 4 / Time: 5.383 sec / Speedup: 2.267 / Efficiency: 57% / LogL: -224128
+Threads: 5 / Time: 4.839 sec / Speedup: 2.522 / Efficiency: 50% / LogL: -224128
+Threads: 6 / Time: 4.591 sec / Speedup: 2.658 / Efficiency: 44% / LogL: -224128
+Determining AUTO threadcount: done in 41.0807 secs using 298.6% CPU
+BEST NUMBER OF THREADS: 5
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Optimizing NNI: done in 0.0517542 secs using 452.9% CPU
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -164335.264
+2. Current log-likelihood: -164333.203
+3. Current log-likelihood: -164331.215
+4. Current log-likelihood: -164329.366
+5. Current log-likelihood: -164327.649
+6. Current log-likelihood: -164326.061
+7. Current log-likelihood: -164324.581
+8. Current log-likelihood: -164323.203
+9. Current log-likelihood: -164321.921
+10. Current log-likelihood: -164320.720
+11. Current log-likelihood: -164319.596
+12. Current log-likelihood: -164318.539
+Optimal log-likelihood: -164317.482
+Rate parameters:  A-C: 1.72804  A-G: 2.67860  A-T: 0.42789  C-G: 0.92534  C-T: 2.45846  G-T: 1.00000
+Base frequencies:  A: 0.310  C: 0.172  G: 0.200  T: 0.318
+Proportion of invariable sites: 0.338
+Gamma shape alpha: 1.475
+Parameters optimization took 12 rounds (0.728 sec)
+Time for fast ML tree search: 1.417 seconds
+NOTE: ModelFinder requires 79 MB RAM!
+ModelFinder will test up to 484 DNA models (sample size: 47732) ...
+No. Model         -LnL         df  AIC          AICc         BIC
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+162 trees examined
+Threads: 1 / Time: 12.029 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -242894
+Threads: 2 / Time: 6.519 sec / Speedup: 1.845 / Efficiency: 92% / LogL: -242894
+Threads: 3 / Time: 5.260 sec / Speedup: 2.287 / Efficiency: 76% / LogL: -242894
+Threads: 4 / Time: 4.324 sec / Speedup: 2.782 / Efficiency: 70% / LogL: -242894
+Threads: 5 / Time: 4.021 sec / Speedup: 2.992 / Efficiency: 60% / LogL: -242894
+Threads: 6 / Time: 3.816 sec / Speedup: 3.153 / Efficiency: 53% / LogL: -242894
+Threads: 7 / Time: 3.529 sec / Speedup: 3.408 / Efficiency: 49% / LogL: -242894
+Determining AUTO threadcount: done in 39.5026 secs using 319.6% CPU
+BEST NUMBER OF THREADS: 6
+1  GTR+F         166898.314   67  333930.627   333930.819   334518.442
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+161 trees examined
+Threads: 1 / Time: 12.064 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -229515
+Threads: 2 / Time: 8.005 sec / Speedup: 1.507 / Efficiency: 75% / LogL: -229515
+Threads: 3 / Time: 5.878 sec / Speedup: 2.052 / Efficiency: 68% / LogL: -229515
+Threads: 4 / Time: 4.439 sec / Speedup: 2.718 / Efficiency: 68% / LogL: -229515
+Threads: 5 / Time: 4.262 sec / Speedup: 2.831 / Efficiency: 57% / LogL: -229515
+Threads: 6 / Time: 3.870 sec / Speedup: 3.117 / Efficiency: 52% / LogL: -229515
+Threads: 7 / Time: 3.601 sec / Speedup: 3.350 / Efficiency: 48% / LogL: -229515
+Determining AUTO threadcount: done in 42.1216 secs using 320.2% CPU
+BEST NUMBER OF THREADS: 6
+2  GTR+F+I       164747.278   68  329630.555   329630.752   330227.144
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.153 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -225001
+Threads: 2 / Time: 7.723 sec / Speedup: 1.574 / Efficiency: 79% / LogL: -225001
+Threads: 3 / Time: 6.261 sec / Speedup: 1.941 / Efficiency: 65% / LogL: -225001
+Threads: 4 / Time: 5.343 sec / Speedup: 2.275 / Efficiency: 57% / LogL: -225001
+Threads: 5 / Time: 4.903 sec / Speedup: 2.478 / Efficiency: 50% / LogL: -225001
+Determining AUTO threadcount: done in 36.3934 secs using 258.4% CPU
+BEST NUMBER OF THREADS: 4
+3  GTR+F+G4      164305.403   68  328746.806   328747.003   329343.394
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+59 trees examined
+Threads: 1 / Time: 12.016 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -221478
+Threads: 2 / Time: 7.815 sec / Speedup: 1.538 / Efficiency: 77% / LogL: -221478
+Threads: 3 / Time: 6.191 sec / Speedup: 1.941 / Efficiency: 65% / LogL: -221478
+Threads: 4 / Time: 5.258 sec / Speedup: 2.285 / Efficiency: 57% / LogL: -221478
+Threads: 5 / Time: 4.819 sec / Speedup: 2.494 / Efficiency: 50% / LogL: -221478
+Determining AUTO threadcount: done in 36.1094 secs using 254.4% CPU
+BEST NUMBER OF THREADS: 4
+4  GTR+F+I+G4    164297.252   69  328732.504   328732.707   329337.866
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+106 trees examined
+Threads: 1 / Time: 12.050 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -228143
+Threads: 2 / Time: 6.282 sec / Speedup: 1.918 / Efficiency: 96% / LogL: -228143
+Threads: 3 / Time: 4.812 sec / Speedup: 2.504 / Efficiency: 83% / LogL: -228143
+Threads: 4 / Time: 4.014 sec / Speedup: 3.002 / Efficiency: 75% / LogL: -228143
+Threads: 5 / Time: 3.730 sec / Speedup: 3.230 / Efficiency: 65% / LogL: -228143
+Threads: 6 / Time: 3.443 sec / Speedup: 3.499 / Efficiency: 58% / LogL: -228143
+Threads: 7 / Time: 3.224 sec / Speedup: 3.738 / Efficiency: 53% / LogL: -228143
+Threads: 8 / Time: 2.990 sec / Speedup: 4.031 / Efficiency: 50% / LogL: -228143
+Threads: 9 / Time: 2.925 sec / Speedup: 4.120 / Efficiency: 46% / LogL: -228143
+Determining AUTO threadcount: done in 43.4785 secs using 385.9% CPU
+BEST NUMBER OF THREADS: 8
+5  GTR+F+R2      164337.302   69  328812.604   328812.807   329417.966
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+77 trees examined
+Threads: 1 / Time: 12.138 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -230099
+Threads: 2 / Time: 7.051 sec / Speedup: 1.722 / Efficiency: 86% / LogL: -230099
+Threads: 3 / Time: 5.518 sec / Speedup: 2.200 / Efficiency: 73% / LogL: -230099
+Threads: 4 / Time: 4.738 sec / Speedup: 2.562 / Efficiency: 64% / LogL: -230099
+Threads: 5 / Time: 4.326 sec / Speedup: 2.806 / Efficiency: 56% / LogL: -230099
+Threads: 6 / Time: 4.049 sec / Speedup: 2.998 / Efficiency: 50% / LogL: -230099
+Determining AUTO threadcount: done in 37.8298 secs using 290.2% CPU
+BEST NUMBER OF THREADS: 5
+6  GTR+F+R3      164199.601   71  328541.202   328541.417   329164.111
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.158 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -224012
+Threads: 2 / Time: 7.810 sec / Speedup: 1.557 / Efficiency: 78% / LogL: -224012
+Threads: 3 / Time: 6.300 sec / Speedup: 1.930 / Efficiency: 64% / LogL: -224012
+Threads: 4 / Time: 5.303 sec / Speedup: 2.293 / Efficiency: 57% / LogL: -224012
+Threads: 5 / Time: 4.882 sec / Speedup: 2.490 / Efficiency: 50% / LogL: -224012
+Determining AUTO threadcount: done in 36.4636 secs using 255.9% CPU
+BEST NUMBER OF THREADS: 4
+7  GTR+F+R4      164146.456   73  328438.913   328439.140   329079.368
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+49 trees examined
+Threads: 1 / Time: 12.151 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -223792
+Threads: 2 / Time: 7.371 sec / Speedup: 1.649 / Efficiency: 82% / LogL: -223792
+Threads: 3 / Time: 5.883 sec / Speedup: 2.065 / Efficiency: 69% / LogL: -223792
+Threads: 4 / Time: 5.073 sec / Speedup: 2.395 / Efficiency: 60% / LogL: -223792
+Threads: 5 / Time: 4.776 sec / Speedup: 2.544 / Efficiency: 51% / LogL: -223792
+Threads: 6 / Time: 4.473 sec / Speedup: 2.716 / Efficiency: 45% / LogL: -223792
+Determining AUTO threadcount: done in 39.7413 secs using 290.9% CPU
+BEST NUMBER OF THREADS: 5
+8  GTR+F+R5      164133.575   75  328417.150   328417.389   329075.152
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+40 trees examined
+Threads: 1 / Time: 12.059 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -224899
+Threads: 2 / Time: 7.599 sec / Speedup: 1.587 / Efficiency: 79% / LogL: -224899
+Threads: 3 / Time: 6.149 sec / Speedup: 1.961 / Efficiency: 65% / LogL: -224899
+Threads: 4 / Time: 5.381 sec / Speedup: 2.241 / Efficiency: 56% / LogL: -224899
+Threads: 5 / Time: 4.893 sec / Speedup: 2.464 / Efficiency: 49% / LogL: -224899
+Determining AUTO threadcount: done in 36.0963 secs using 256.7% CPU
+BEST NUMBER OF THREADS: 4
+9  GTR+F+R6      164127.634   77  328409.268   328409.520   329084.817
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+102 trees examined
+Threads: 1 / Time: 12.016 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -217658
+Threads: 2 / Time: 7.509 sec / Speedup: 1.600 / Efficiency: 80% / LogL: -217658
+Threads: 3 / Time: 4.867 sec / Speedup: 2.469 / Efficiency: 82% / LogL: -217658
+Threads: 4 / Time: 4.041 sec / Speedup: 2.974 / Efficiency: 74% / LogL: -217658
+Threads: 5 / Time: 3.709 sec / Speedup: 3.240 / Efficiency: 65% / LogL: -217658
+Threads: 6 / Time: 3.532 sec / Speedup: 3.402 / Efficiency: 57% / LogL: -217658
+Threads: 7 / Time: 3.173 sec / Speedup: 3.787 / Efficiency: 54% / LogL: -217658
+Threads: 8 / Time: 2.980 sec / Speedup: 4.033 / Efficiency: 50% / LogL: -217658
+Threads: 9 / Time: 2.881 sec / Speedup: 4.170 / Efficiency: 46% / LogL: -217658
+Determining AUTO threadcount: done in 44.7177 secs using 379.4% CPU
+BEST NUMBER OF THREADS: 8
+14  GTR+F+I+I+R2  164235.429   70  328610.858   328611.067   329224.993
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+74 trees examined
+Threads: 1 / Time: 12.082 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -214908
+Threads: 2 / Time: 6.932 sec / Speedup: 1.743 / Efficiency: 87% / LogL: -214908
+Threads: 3 / Time: 5.432 sec / Speedup: 2.224 / Efficiency: 74% / LogL: -214908
+Threads: 4 / Time: 4.593 sec / Speedup: 2.631 / Efficiency: 66% / LogL: -214908
+Threads: 5 / Time: 4.249 sec / Speedup: 2.844 / Efficiency: 57% / LogL: -214908
+Threads: 6 / Time: 3.934 sec / Speedup: 3.071 / Efficiency: 51% / LogL: -214908
+Threads: 7 / Time: 3.718 sec / Speedup: 3.250 / Efficiency: 46% / LogL: -214908
+Determining AUTO threadcount: done in 40.9502 secs using 324.3% CPU
+BEST NUMBER OF THREADS: 6
+15  GTR+F+I+I+R3  164186.536   72  328517.073   328517.293   329148.755
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+59 trees examined
+Threads: 1 / Time: 12.084 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -207587
+Threads: 2 / Time: 7.824 sec / Speedup: 1.545 / Efficiency: 77% / LogL: -207587
+Threads: 3 / Time: 6.247 sec / Speedup: 1.935 / Efficiency: 64% / LogL: -207587
+Threads: 4 / Time: 5.356 sec / Speedup: 2.256 / Efficiency: 56% / LogL: -207587
+Threads: 5 / Time: 4.919 sec / Speedup: 2.457 / Efficiency: 49% / LogL: -207587
+Determining AUTO threadcount: done in 36.441 secs using 258.3% CPU
+BEST NUMBER OF THREADS: 4
+16  GTR+F+I+I+R4  164129.384   74  328406.769   328407.002   329055.997
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+48 trees examined
+Threads: 1 / Time: 12.045 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -213932
+Threads: 2 / Time: 7.291 sec / Speedup: 1.652 / Efficiency: 83% / LogL: -213932
+Threads: 3 / Time: 5.811 sec / Speedup: 2.073 / Efficiency: 69% / LogL: -213932
+Threads: 4 / Time: 5.086 sec / Speedup: 2.368 / Efficiency: 59% / LogL: -213932
+Threads: 5 / Time: 4.774 sec / Speedup: 2.523 / Efficiency: 50% / LogL: -213932
+Threads: 6 / Time: 4.477 sec / Speedup: 2.690 / Efficiency: 45% / LogL: -213932
+Determining AUTO threadcount: done in 39.5 secs using 292.1% CPU
+BEST NUMBER OF THREADS: 5
+17  GTR+F+I+I+R5  164127.217   76  328406.434   328406.680   329073.209
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.160 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -214550
+Threads: 2 / Time: 7.725 sec / Speedup: 1.574 / Efficiency: 79% / LogL: -214550
+Threads: 3 / Time: 6.259 sec / Speedup: 1.943 / Efficiency: 65% / LogL: -214550
+Threads: 4 / Time: 5.354 sec / Speedup: 2.271 / Efficiency: 57% / LogL: -214550
+Threads: 5 / Time: 4.914 sec / Speedup: 2.475 / Efficiency: 49% / LogL: -214550
+Determining AUTO threadcount: done in 36.4218 secs using 256.4% CPU
+BEST NUMBER OF THREADS: 4
+38  SYM+I+I+R4    166648.622   71  333439.245   333439.459   334062.153
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+61 trees examined
+Threads: 1 / Time: 12.120 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -210178
+Threads: 2 / Time: 7.843 sec / Speedup: 1.545 / Efficiency: 77% / LogL: -210178
+Threads: 3 / Time: 6.297 sec / Speedup: 1.925 / Efficiency: 64% / LogL: -210178
+Threads: 4 / Time: 5.420 sec / Speedup: 2.236 / Efficiency: 56% / LogL: -210178
+Threads: 5 / Time: 4.966 sec / Speedup: 2.441 / Efficiency: 49% / LogL: -210178
+Determining AUTO threadcount: done in 36.6558 secs using 255.4% CPU
+BEST NUMBER OF THREADS: 4
+60  TVM+F+I+I+R4  164135.469   73  328416.938   328417.165   329057.393
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.038 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -221765
+Threads: 2 / Time: 7.741 sec / Speedup: 1.555 / Efficiency: 78% / LogL: -221765
+Threads: 3 / Time: 6.237 sec / Speedup: 1.930 / Efficiency: 64% / LogL: -221765
+Threads: 4 / Time: 5.380 sec / Speedup: 2.237 / Efficiency: 56% / LogL: -221765
+Threads: 5 / Time: 4.922 sec / Speedup: 2.446 / Efficiency: 49% / LogL: -221765
+Determining AUTO threadcount: done in 36.3277 secs using 256.9% CPU
+BEST NUMBER OF THREADS: 4
+82  TVMe+I+I+R4   166682.358   70  333504.716   333504.925   334118.851
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+61 trees examined
+Threads: 1 / Time: 12.167 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -217572
+Threads: 2 / Time: 7.839 sec / Speedup: 1.552 / Efficiency: 78% / LogL: -217572
+Threads: 3 / Time: 6.300 sec / Speedup: 1.931 / Efficiency: 64% / LogL: -217572
+Threads: 4 / Time: 5.444 sec / Speedup: 2.235 / Efficiency: 56% / LogL: -217572
+Threads: 5 / Time: 4.955 sec / Speedup: 2.455 / Efficiency: 49% / LogL: -217572
+Determining AUTO threadcount: done in 36.7145 secs using 255.6% CPU
+BEST NUMBER OF THREADS: 4
+104  TIM3+F+I+I+R4 164503.123   72  329150.247   329150.467   329781.929
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.104 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -220362
+Threads: 2 / Time: 7.803 sec / Speedup: 1.551 / Efficiency: 78% / LogL: -220362
+Threads: 3 / Time: 6.262 sec / Speedup: 1.933 / Efficiency: 64% / LogL: -220362
+Threads: 4 / Time: 5.340 sec / Speedup: 2.267 / Efficiency: 57% / LogL: -220362
+Threads: 5 / Time: 4.944 sec / Speedup: 2.448 / Efficiency: 49% / LogL: -220362
+Determining AUTO threadcount: done in 36.4627 secs using 256.3% CPU
+BEST NUMBER OF THREADS: 4
+126  TIM3e+I+I+R4  167030.920   69  334199.839   334200.042   334805.201
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+61 trees examined
+Threads: 1 / Time: 12.185 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -213359
+Threads: 2 / Time: 7.868 sec / Speedup: 1.549 / Efficiency: 77% / LogL: -213359
+Threads: 3 / Time: 6.319 sec / Speedup: 1.928 / Efficiency: 64% / LogL: -213359
+Threads: 4 / Time: 5.446 sec / Speedup: 2.237 / Efficiency: 56% / LogL: -213359
+Threads: 5 / Time: 5.001 sec / Speedup: 2.436 / Efficiency: 49% / LogL: -213359
+Determining AUTO threadcount: done in 36.8301 secs using 255.8% CPU
+BEST NUMBER OF THREADS: 4
+148  TIM2+F+I+I+R4 164968.552   72  330081.105   330081.326   330712.787
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.032 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -213991
+Threads: 2 / Time: 7.738 sec / Speedup: 1.555 / Efficiency: 78% / LogL: -213991
+Threads: 3 / Time: 6.219 sec / Speedup: 1.935 / Efficiency: 64% / LogL: -213991
+Threads: 4 / Time: 5.375 sec / Speedup: 2.238 / Efficiency: 56% / LogL: -213991
+Threads: 5 / Time: 4.921 sec / Speedup: 2.445 / Efficiency: 49% / LogL: -213991
+Determining AUTO threadcount: done in 36.2956 secs using 257% CPU
+BEST NUMBER OF THREADS: 4
+170  TIM2e+I+I+R4  167051.055   69  334240.110   334240.312   334845.471
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.041 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -212895
+Threads: 2 / Time: 7.811 sec / Speedup: 1.542 / Efficiency: 77% / LogL: -212895
+Threads: 3 / Time: 6.228 sec / Speedup: 1.933 / Efficiency: 64% / LogL: -212895
+Threads: 4 / Time: 5.388 sec / Speedup: 2.235 / Efficiency: 56% / LogL: -212895
+Threads: 5 / Time: 4.940 sec / Speedup: 2.438 / Efficiency: 49% / LogL: -212895
+Determining AUTO threadcount: done in 36.4193 secs using 255.7% CPU
+BEST NUMBER OF THREADS: 4
+192  TIM+F+I+I+R4  164438.368   72  329020.736   329020.956   329652.417
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.056 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -211314
+Threads: 2 / Time: 7.811 sec / Speedup: 1.544 / Efficiency: 77% / LogL: -211314
+Threads: 3 / Time: 6.281 sec / Speedup: 1.919 / Efficiency: 64% / LogL: -211314
+Threads: 4 / Time: 5.380 sec / Speedup: 2.241 / Efficiency: 56% / LogL: -211314
+Threads: 5 / Time: 4.951 sec / Speedup: 2.435 / Efficiency: 49% / LogL: -211314
+Determining AUTO threadcount: done in 36.4895 secs using 255.9% CPU
+BEST NUMBER OF THREADS: 4
+214  TIMe+I+I+R4   166746.746   69  333631.492   333631.695   334236.854
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.063 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -212901
+Threads: 2 / Time: 7.727 sec / Speedup: 1.561 / Efficiency: 78% / LogL: -212901
+Threads: 3 / Time: 6.280 sec / Speedup: 1.921 / Efficiency: 64% / LogL: -212901
+Threads: 4 / Time: 5.367 sec / Speedup: 2.248 / Efficiency: 56% / LogL: -212901
+Threads: 5 / Time: 4.946 sec / Speedup: 2.439 / Efficiency: 49% / LogL: -212901
+Determining AUTO threadcount: done in 36.3924 secs using 255.9% CPU
+BEST NUMBER OF THREADS: 4
+236  TPM3u+F+I+I+R4 164509.256   71  329160.511   329160.726   329783.419
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+59 trees examined
+Threads: 1 / Time: 12.056 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -214736
+Threads: 2 / Time: 7.620 sec / Speedup: 1.582 / Efficiency: 79% / LogL: -214736
+Threads: 3 / Time: 6.147 sec / Speedup: 1.961 / Efficiency: 65% / LogL: -214736
+Threads: 4 / Time: 5.291 sec / Speedup: 2.279 / Efficiency: 57% / LogL: -214736
+Threads: 5 / Time: 4.850 sec / Speedup: 2.486 / Efficiency: 50% / LogL: -214736
+Determining AUTO threadcount: done in 35.9716 secs using 255.2% CPU
+BEST NUMBER OF THREADS: 4
+258  TPM3+I+I+R4   167063.403   68  334262.805   334263.002   334859.394
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+61 trees examined
+Threads: 1 / Time: 12.186 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -213200
+Threads: 2 / Time: 7.869 sec / Speedup: 1.549 / Efficiency: 77% / LogL: -213200
+Threads: 3 / Time: 6.358 sec / Speedup: 1.917 / Efficiency: 64% / LogL: -213200
+Threads: 4 / Time: 5.506 sec / Speedup: 2.213 / Efficiency: 55% / LogL: -213200
+Threads: 5 / Time: 4.964 sec / Speedup: 2.455 / Efficiency: 49% / LogL: -213200
+Determining AUTO threadcount: done in 36.892 secs using 256.6% CPU
+BEST NUMBER OF THREADS: 4
+280  TPM2u+F+I+I+R4 164980.197   71  330102.395   330102.609   330725.303
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+61 trees examined
+Threads: 1 / Time: 12.181 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -219042
+Threads: 2 / Time: 7.836 sec / Speedup: 1.555 / Efficiency: 78% / LogL: -219042
+Threads: 3 / Time: 6.343 sec / Speedup: 1.920 / Efficiency: 64% / LogL: -219042
+Threads: 4 / Time: 5.464 sec / Speedup: 2.229 / Efficiency: 56% / LogL: -219042
+Threads: 5 / Time: 5.011 sec / Speedup: 2.431 / Efficiency: 49% / LogL: -219042
+Determining AUTO threadcount: done in 36.8446 secs using 256.1% CPU
+BEST NUMBER OF THREADS: 4
+302  TPM2+I+I+R4   167083.663   68  334303.327   334303.524   334899.915
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+61 trees examined
+Threads: 1 / Time: 12.137 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -217342
+Threads: 2 / Time: 7.794 sec / Speedup: 1.557 / Efficiency: 78% / LogL: -217342
+Threads: 3 / Time: 6.343 sec / Speedup: 1.913 / Efficiency: 64% / LogL: -217342
+Threads: 4 / Time: 5.452 sec / Speedup: 2.226 / Efficiency: 56% / LogL: -217342
+Threads: 5 / Time: 4.985 sec / Speedup: 2.435 / Efficiency: 49% / LogL: -217342
+Determining AUTO threadcount: done in 36.7209 secs using 257.1% CPU
+BEST NUMBER OF THREADS: 4
+324  K3Pu+F+I+I+R4 164449.896   71  329041.792   329042.007   329664.701
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.052 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -215048
+Threads: 2 / Time: 7.836 sec / Speedup: 1.538 / Efficiency: 77% / LogL: -215048
+Threads: 3 / Time: 6.225 sec / Speedup: 1.936 / Efficiency: 65% / LogL: -215048
+Threads: 4 / Time: 5.400 sec / Speedup: 2.232 / Efficiency: 56% / LogL: -215048
+Threads: 5 / Time: 4.918 sec / Speedup: 2.450 / Efficiency: 49% / LogL: -215048
+Determining AUTO threadcount: done in 36.4413 secs using 255.5% CPU
+BEST NUMBER OF THREADS: 4
+346  K3P+I+I+R4    166778.068   68  333692.136   333692.333   334288.725
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.121 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -209751
+Threads: 2 / Time: 7.745 sec / Speedup: 1.565 / Efficiency: 78% / LogL: -209751
+Threads: 3 / Time: 6.228 sec / Speedup: 1.946 / Efficiency: 65% / LogL: -209751
+Threads: 4 / Time: 5.403 sec / Speedup: 2.243 / Efficiency: 56% / LogL: -209751
+Threads: 5 / Time: 4.910 sec / Speedup: 2.469 / Efficiency: 49% / LogL: -209751
+Determining AUTO threadcount: done in 36.4153 secs using 255.5% CPU
+BEST NUMBER OF THREADS: 4
+368  TN+F+I+I+R4   164971.566   71  330085.132   330085.346   330708.040
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.067 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -221016
+Threads: 2 / Time: 7.746 sec / Speedup: 1.558 / Efficiency: 78% / LogL: -221016
+Threads: 3 / Time: 6.227 sec / Speedup: 1.938 / Efficiency: 65% / LogL: -221016
+Threads: 4 / Time: 5.346 sec / Speedup: 2.257 / Efficiency: 56% / LogL: -221016
+Threads: 5 / Time: 4.907 sec / Speedup: 2.459 / Efficiency: 49% / LogL: -221016
+Determining AUTO threadcount: done in 36.3027 secs using 255.5% CPU
+BEST NUMBER OF THREADS: 4
+390  TNe+I+I+R4    167103.018   68  334342.035   334342.232   334938.624
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.134 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -210879
+Threads: 2 / Time: 7.770 sec / Speedup: 1.562 / Efficiency: 78% / LogL: -210879
+Threads: 3 / Time: 6.208 sec / Speedup: 1.954 / Efficiency: 65% / LogL: -210879
+Threads: 4 / Time: 5.359 sec / Speedup: 2.264 / Efficiency: 57% / LogL: -210879
+Threads: 5 / Time: 4.859 sec / Speedup: 2.497 / Efficiency: 50% / LogL: -210879
+Determining AUTO threadcount: done in 36.3419 secs using 254.8% CPU
+BEST NUMBER OF THREADS: 4
+412  HKY+F+I+I+R4  164982.973   70  330105.947   330106.155   330720.082
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.013 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -213422
+Threads: 2 / Time: 7.752 sec / Speedup: 1.550 / Efficiency: 77% / LogL: -213422
+Threads: 3 / Time: 6.236 sec / Speedup: 1.926 / Efficiency: 64% / LogL: -213422
+Threads: 4 / Time: 5.334 sec / Speedup: 2.252 / Efficiency: 56% / LogL: -213422
+Threads: 5 / Time: 4.894 sec / Speedup: 2.455 / Efficiency: 49% / LogL: -213422
+Determining AUTO threadcount: done in 36.2382 secs using 255.6% CPU
+BEST NUMBER OF THREADS: 4
+434  K2P+I+I+R4    167134.398   67  334402.796   334402.987   334990.611
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.054 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -217808
+Threads: 2 / Time: 7.726 sec / Speedup: 1.560 / Efficiency: 78% / LogL: -217808
+Threads: 3 / Time: 6.202 sec / Speedup: 1.944 / Efficiency: 65% / LogL: -217808
+Threads: 4 / Time: 5.388 sec / Speedup: 2.237 / Efficiency: 56% / LogL: -217808
+Threads: 5 / Time: 4.941 sec / Speedup: 2.440 / Efficiency: 49% / LogL: -217808
+Determining AUTO threadcount: done in 36.3198 secs using 255.8% CPU
+BEST NUMBER OF THREADS: 4
+456  F81+F+I+I+R4  167073.009   69  334284.019   334284.221   334889.380
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+60 trees examined
+Threads: 1 / Time: 12.133 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -224380
+Threads: 2 / Time: 7.696 sec / Speedup: 1.576 / Efficiency: 79% / LogL: -224380
+Threads: 3 / Time: 6.292 sec / Speedup: 1.928 / Efficiency: 64% / LogL: -224380
+Threads: 4 / Time: 5.371 sec / Speedup: 2.259 / Efficiency: 56% / LogL: -224380
+Threads: 5 / Time: 4.926 sec / Speedup: 2.463 / Efficiency: 49% / LogL: -224380
+Determining AUTO threadcount: done in 36.4281 secs using 255.9% CPU
+BEST NUMBER OF THREADS: 4
+478  JC+I+I+R4     168991.592   66  338115.184   338115.369   338694.225
+Akaike Information Criterion:           GTR+F+I+I+R5
+Corrected Akaike Information Criterion: GTR+F+I+I+R5
+Bayesian Information Criterion:         GTR+F+I+I+R4
+Best-fit model: GTR+F+I+I+R4 chosen according to BIC
+All model information printed to concatenation_fas_iq_tree.model.gz
+CPU time for ModelFinder: 4292.609 seconds (1h:11m:32s)
+Wall-clock time for ModelFinder: 1468.967 seconds (0h:24m:28s)
+NOTE: 31 MB RAM (0 GB) is required!
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+59 trees examined
+Threads: 1 / Time: 12.109 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -215878
+Threads: 2 / Time: 6.896 sec / Speedup: 1.756 / Efficiency: 88% / LogL: -215878
+Threads: 3 / Time: 5.556 sec / Speedup: 2.179 / Efficiency: 73% / LogL: -215878
+Threads: 4 / Time: 4.806 sec / Speedup: 2.519 / Efficiency: 63% / LogL: -215878
+Threads: 5 / Time: 4.502 sec / Speedup: 2.690 / Efficiency: 54% / LogL: -215878
+Threads: 6 / Time: 4.241 sec / Speedup: 2.855 / Efficiency: 48% / LogL: -215878
+Determining AUTO threadcount: done in 38.1211 secs using 289.5% CPU
+BEST NUMBER OF THREADS: 5
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -164129.384
+2. Current log-likelihood: -164129.309
+3. Current log-likelihood: -164129.235
+4. Current log-likelihood: -164129.173
+5. Current log-likelihood: -164129.111
+6. Current log-likelihood: -164129.059
+7. Current log-likelihood: -164129.012
+8. Current log-likelihood: -164128.966
+9. Current log-likelihood: -164128.925
+10. Current log-likelihood: -164128.886
+11. Current log-likelihood: -164128.848
+12. Current log-likelihood: -164128.815
+13. Current log-likelihood: -164128.783
+14. Current log-likelihood: -164128.751
+15. Current log-likelihood: -164128.721
+16. Current log-likelihood: -164128.694
+17. Current log-likelihood: -164128.668
+18. Current log-likelihood: -164128.641
+19. Current log-likelihood: -164128.616
+20. Current log-likelihood: -164128.590
+21. Current log-likelihood: -164128.566
+22. Current log-likelihood: -164128.542
+23. Current log-likelihood: -164128.522
+24. Current log-likelihood: -164128.505
+25. Current log-likelihood: -164128.482
+26. Current log-likelihood: -164128.468
+27. Current log-likelihood: -164128.447
+28. Current log-likelihood: -164128.429
+29. Current log-likelihood: -164128.415
+30. Current log-likelihood: -164128.405
+31. Current log-likelihood: -164128.391
+32. Current log-likelihood: -164128.377
+Optimal log-likelihood: -164128.365
+Rate parameters:  A-C: 1.78433  A-G: 2.75790  A-T: 0.42038  C-G: 0.93909  C-T: 2.53511  G-T: 1.00000
+Base frequencies:  A: 0.310  C: 0.172  G: 0.200  T: 0.318
+Proportion of invariable sites: 0.287
+Site proportion and rates:  (0.244,0.546) (0.255,0.736) (0.209,2.666) (0.006,21.145)
+Parameters optimization took 32 rounds (3.436 sec)
+Wrote distance file to...
+BEST SCORE FOUND : -164128.365
+Total tree length: 1.471
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 127.484 sec (0h:2m:7s)
+Total wall-clock time used: 41.565 sec (0h:0m:41s)
+Analysis results written to:
+IQ-TREE report:                concatenation_fas_iq_tree.iqtree
+Tree used for ModelFinder:     concatenation_fas_iq_tree.treefile
+Screen log file:               concatenation_fas_iq_tree.log
+Date and Time: Wed Aug 05 02:19:38 2026
